@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Learn sorting by doing, with interactive drag-and-drop exercises.">
+<title>Sorting Lab — Learn by doing</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="engine.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<main>
+<header><p class="eyebrow">INTERACTIVE ALGORITHMS</p><h1>Sorting Lab</h1><p>Don't just watch sorting. Do it yourself.</p></header>
+<section class="panel" aria-label="Practice settings">
+<div class="controls"><label>Algorithm <select id="mode"><option value="insertion">Insertion sort</option><option value="bubble">Bubble sort</option><option value="free">Free sorting</option></select></label><button id="shuffle">Shuffle</button><button id="reset">Reset</button></div>
+<form id="custom"><label for="numbers">Your array</label><div class="controls"><input id="numbers" value="7, 3, 8, 2, 6, 4, 5" placeholder="Comma-separated integers" required><button type="submit">Load</button></div></form>
+</section>
+<section class="panel" aria-label="Sorting exercise">
+<div class="stats"><div><small>Correct steps</small><strong id="correct">0</strong></div><div><small>Mistakes</small><strong id="wrong">0</strong></div><div><small>Progress</small><strong id="progress">0%</strong></div></div>
+<h2 id="task"></h2>
+<div id="board" class="board" aria-label="Array"></div>
+<div class="legend"><span><i class="sorted"></i>Sorted portion</span><span><i class="current"></i>Current element(s)</span><span><i></i>Remaining</span></div>
+<p class="muted">Drag a bar onto another position, or select two bars with clicks, taps, or Enter/Space. If no move is needed, submit as is.</p>
+<div class="controls"><button class="primary" id="check">Check my move</button><button id="undo">Undo move</button><button id="hint">Hint</button></div>
+<p id="feedback" role="status" aria-live="polite"></p>
+</section>
+<footer><a href="https://github.com/TraiNguyenVan/sorting-lab">Source on GitHub</a> · MIT licensed · No tracking or external dependencies</footer>
+</main>
+</body></html>
